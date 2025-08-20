@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    
+        <script>
+            L_NO_TOUCH = false;
+            L_DISABLE_3D = false;
+        </script>
+    
+    <style>html, body {width: 100%;height: 100%;margin: 0;padding: 0;}</style>
+    <style>#map {position:absolute;top:0;bottom:0;right:0;left:0;}</style>
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.6.0/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-1.12.4.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.2.0/js/bootstrap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.6.0/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.2.0/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.2.0/css/bootstrap-theme.min.css"/>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.6.3/css/font-awesome.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_41a4cf4ce5df7e653e7bb91daa78eceb {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+            </style>
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_41a4cf4ce5df7e653e7bb91daa78eceb" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_41a4cf4ce5df7e653e7bb91daa78eceb = L.map(
+                "map_41a4cf4ce5df7e653e7bb91daa78eceb",
+                {
+                    center: [4.7587238682, 11.202636248666666],
+                    crs: L.CRS.EPSG3857,
+                    zoom: 9,
+                    zoomControl: true,
+                    preferCanvas: false,
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_9e26c2e2e96fc388067333ae82ce9f34 = L.tileLayer(
+                "https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {"attribution": "Data by \u0026copy; \u003ca href=\"http://openstreetmap.org\"\u003eOpenStreetMap\u003c/a\u003e, under \u003ca href=\"http://www.openstreetmap.org/copyright\"\u003eODbL\u003c/a\u003e.", "detectRetina": false, "maxNativeZoom": 18, "maxZoom": 18, "minZoom": 0, "noWrap": false, "opacity": 1, "subdomains": "abc", "tms": false}
+            ).addTo(map_41a4cf4ce5df7e653e7bb91daa78eceb);
+        
+    
+            var marker_b3d9aff3659fb8e592b07fe4c96f8c8c = L.marker(
+                [4.87, 11.25],
+                {}
+            ).addTo(map_41a4cf4ce5df7e653e7bb91daa78eceb);
+        
+    
+            var icon_f5d49b65b54d2ffd10143b82d354b7a2 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_b3d9aff3659fb8e592b07fe4c96f8c8c.setIcon(icon_f5d49b65b54d2ffd10143b82d354b7a2);
+        
+    
+        var popup_70a6cc96be864e0919d142b00c3e823e = L.popup({"maxWidth": "100%"});
+
+        
+            var html_0c421c26de3b5b4f06ddb37217fc4a9f = $(`<div id="html_0c421c26de3b5b4f06ddb37217fc4a9f" style="width: 100.0%; height: 100.0%;">Bâton de manioc<br>Kiki</div>`)[0];
+            popup_70a6cc96be864e0919d142b00c3e823e.setContent(html_0c421c26de3b5b4f06ddb37217fc4a9f);
+        
+
+        marker_b3d9aff3659fb8e592b07fe4c96f8c8c.bindPopup(popup_70a6cc96be864e0919d142b00c3e823e)
+        ;
+
+        
+    
+    
+            var marker_52ef091e8b208a8a0f9b0708f4c56077 = L.marker(
+                [4.41, 11.12],
+                {}
+            ).addTo(map_41a4cf4ce5df7e653e7bb91daa78eceb);
+        
+    
+            var icon_b5932436ef78a730e3e14794f482d22b = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_52ef091e8b208a8a0f9b0708f4c56077.setIcon(icon_b5932436ef78a730e3e14794f482d22b);
+        
+    
+        var popup_ce0f71e96a1ac8eb08d169e26f372034 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_9c9508e119ebc13d3b8968c2d174249b = $(`<div id="html_9c9508e119ebc13d3b8968c2d174249b" style="width: 100.0%; height: 100.0%;">Bâton de manioc<br>Mouko（Kiiki近郊）</div>`)[0];
+            popup_ce0f71e96a1ac8eb08d169e26f372034.setContent(html_9c9508e119ebc13d3b8968c2d174249b);
+        
+
+        marker_52ef091e8b208a8a0f9b0708f4c56077.bindPopup(popup_ce0f71e96a1ac8eb08d169e26f372034)
+        ;
+
+        
+    
+    
+            var marker_42552689e3d61920918d0ee5ae4e884f = L.marker(
+                [4.816, 11.2],
+                {}
+            ).addTo(map_41a4cf4ce5df7e653e7bb91daa78eceb);
+        
+    
+            var icon_d14e6b2d878dd7135a5500f921dac7a0 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_42552689e3d61920918d0ee5ae4e884f.setIcon(icon_d14e6b2d878dd7135a5500f921dac7a0);
+        
+    
+        var popup_c732e2b6c07d8dc5cb4e26955ffbaa76 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_8cf581dd5b39e31e999e0bce6aa5b9fb = $(`<div id="html_8cf581dd5b39e31e999e0bce6aa5b9fb" style="width: 100.0%; height: 100.0%;">Couscous<br>Goro</div>`)[0];
+            popup_c732e2b6c07d8dc5cb4e26955ffbaa76.setContent(html_8cf581dd5b39e31e999e0bce6aa5b9fb);
+        
+
+        marker_42552689e3d61920918d0ee5ae4e884f.bindPopup(popup_c732e2b6c07d8dc5cb4e26955ffbaa76)
+        ;
+
+        
+    
+    
+            var marker_f06bbbc6a867c6c49da4b830f1dc2293 = L.marker(
+                [4.732, 11.225],
+                {}
+            ).addTo(map_41a4cf4ce5df7e653e7bb91daa78eceb);
+        
+    
+            var icon_4ea9bb5cd4ca642127551483c8aef5b1 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_f06bbbc6a867c6c49da4b830f1dc2293.setIcon(icon_4ea9bb5cd4ca642127551483c8aef5b1);
+        
+    
+        var popup_ceff011b39953df67dd85f50dc3be10a = L.popup({"maxWidth": "100%"});
+
+        
+            var html_cc8b97eea896d7f771f2b1a2063d9f80 = $(`<div id="html_cc8b97eea896d7f771f2b1a2063d9f80" style="width: 100.0%; height: 100.0%;">Couscous<br>Bafia市場</div>`)[0];
+            popup_ceff011b39953df67dd85f50dc3be10a.setContent(html_cc8b97eea896d7f771f2b1a2063d9f80);
+        
+
+        marker_f06bbbc6a867c6c49da4b830f1dc2293.bindPopup(popup_ceff011b39953df67dd85f50dc3be10a)
+        ;
+
+        
+    
+    
+            var marker_4168626de8abb7ca0e39b231c5ad888c = L.marker(
+                [4.75, 11.217],
+                {}
+            ).addTo(map_41a4cf4ce5df7e653e7bb91daa78eceb);
+        
+    
+            var icon_eba861f94bd8b5f71756b0583a0e3d44 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_4168626de8abb7ca0e39b231c5ad888c.setIcon(icon_eba861f94bd8b5f71756b0583a0e3d44);
+        
+    
+        var popup_a658fdbc4a0ce11a06c46b99ce48ed56 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_81e1735636d352caac91bd4416d35f68 = $(`<div id="html_81e1735636d352caac91bd4416d35f68" style="width: 100.0%; height: 100.0%;">Couscous<br>Bafia</div>`)[0];
+            popup_a658fdbc4a0ce11a06c46b99ce48ed56.setContent(html_81e1735636d352caac91bd4416d35f68);
+        
+
+        marker_4168626de8abb7ca0e39b231c5ad888c.bindPopup(popup_a658fdbc4a0ce11a06c46b99ce48ed56)
+        ;
+
+        
+    
+    
+            var marker_7744d2cd619e6b1d1806ea6789cd9388 = L.marker(
+                [4.8108, 11.1806],
+                {}
+            ).addTo(map_41a4cf4ce5df7e653e7bb91daa78eceb);
+        
+    
+            var icon_b4edbe226e65443373c706c364dccca5 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_7744d2cd619e6b1d1806ea6789cd9388.setIcon(icon_b4edbe226e65443373c706c364dccca5);
+        
+    
+        var popup_0ac56d57d625c5868145ccc18af8c94c = L.popup({"maxWidth": "100%"});
+
+        
+            var html_d52954c2188da5734fb8363122bf84d8 = $(`<div id="html_d52954c2188da5734fb8363122bf84d8" style="width: 100.0%; height: 100.0%;">Gari<br>Bape</div>`)[0];
+            popup_0ac56d57d625c5868145ccc18af8c94c.setContent(html_d52954c2188da5734fb8363122bf84d8);
+        
+
+        marker_7744d2cd619e6b1d1806ea6789cd9388.bindPopup(popup_0ac56d57d625c5868145ccc18af8c94c)
+        ;
+
+        
+    
+    
+            var marker_7d6b7e0d7788c69f1971966f9e65ce74 = L.marker(
+                [4.8108, 11.1806],
+                {}
+            ).addTo(map_41a4cf4ce5df7e653e7bb91daa78eceb);
+        
+    
+            var icon_0c82803ed7c9cc2f875e15c5b49aacc6 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_7d6b7e0d7788c69f1971966f9e65ce74.setIcon(icon_0c82803ed7c9cc2f875e15c5b49aacc6);
+        
+    
+        var popup_21d272bee768927dcfeb76c4bfd88fe8 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_c1f8c0715b89fe7e82526887563afc23 = $(`<div id="html_c1f8c0715b89fe7e82526887563afc23" style="width: 100.0%; height: 100.0%;">Gari<br>Bape</div>`)[0];
+            popup_21d272bee768927dcfeb76c4bfd88fe8.setContent(html_c1f8c0715b89fe7e82526887563afc23);
+        
+
+        marker_7d6b7e0d7788c69f1971966f9e65ce74.bindPopup(popup_21d272bee768927dcfeb76c4bfd88fe8)
+        ;
+
+        
+    
+    
+            var marker_4c289bacf9d82156648955b979f4ff20 = L.marker(
+                [4.816, 11.2],
+                {}
+            ).addTo(map_41a4cf4ce5df7e653e7bb91daa78eceb);
+        
+    
+            var icon_dfcbf70b17bcf2279d18f85a6f6319b6 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_4c289bacf9d82156648955b979f4ff20.setIcon(icon_dfcbf70b17bcf2279d18f85a6f6319b6);
+        
+    
+        var popup_3848abf4c257f3a04adaa476af9050e7 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_1a17f434f1b2711d2b94d974d20ae92b = $(`<div id="html_1a17f434f1b2711d2b94d974d20ae92b" style="width: 100.0%; height: 100.0%;">Tubercule（イモ）<br>Goro (Mbam et Kim)</div>`)[0];
+            popup_3848abf4c257f3a04adaa476af9050e7.setContent(html_1a17f434f1b2711d2b94d974d20ae92b);
+        
+
+        marker_4c289bacf9d82156648955b979f4ff20.bindPopup(popup_3848abf4c257f3a04adaa476af9050e7)
+        ;
+
+        
+    
+    
+            var marker_6d0058122f784ec9a8bf9e50001cf679 = L.marker(
+                [4.433258023, 11.23334373],
+                {}
+            ).addTo(map_41a4cf4ce5df7e653e7bb91daa78eceb);
+        
+    
+            var icon_67d79152c81f319034e22467aed8e237 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_6d0058122f784ec9a8bf9e50001cf679.setIcon(icon_67d79152c81f319034e22467aed8e237);
+        
+    
+        var popup_aad56e64390a4aa3a298677e1ee5cd0a = L.popup({"maxWidth": "100%"});
+
+        
+            var html_da51af264723aa7eeb7b784cd6feacea = $(`<div id="html_da51af264723aa7eeb7b784cd6feacea" style="width: 100.0%; height: 100.0%;">Tubercule（イモ）<br>Balamba</div>`)[0];
+            popup_aad56e64390a4aa3a298677e1ee5cd0a.setContent(html_da51af264723aa7eeb7b784cd6feacea);
+        
+
+        marker_6d0058122f784ec9a8bf9e50001cf679.bindPopup(popup_aad56e64390a4aa3a298677e1ee5cd0a)
+        ;
+
+        
+    
+    
+            var marker_693d52c6e455a25796d3ad175def4266 = L.marker(
+                [4.8, 11.15],
+                {}
+            ).addTo(map_41a4cf4ce5df7e653e7bb91daa78eceb);
+        
+    
+            var icon_d5327e8800d65ed82aa71a74c97e9f40 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_693d52c6e455a25796d3ad175def4266.setIcon(icon_d5327e8800d65ed82aa71a74c97e9f40);
+        
+    
+        var popup_8c6f80517bafc2a0a905694fd108330a = L.popup({"maxWidth": "100%"});
+
+        
+            var html_ddda8bcc93763ca991d2887c5e250ef3 = $(`<div id="html_ddda8bcc93763ca991d2887c5e250ef3" style="width: 100.0%; height: 100.0%;">Tubercule（イモ）<br>Kiboum (vers Diki)</div>`)[0];
+            popup_8c6f80517bafc2a0a905694fd108330a.setContent(html_ddda8bcc93763ca991d2887c5e250ef3);
+        
+
+        marker_693d52c6e455a25796d3ad175def4266.bindPopup(popup_8c6f80517bafc2a0a905694fd108330a)
+        ;
+
+        
+    
+    
+            var marker_cac7ee36038293e68d09968da6a2dd4b = L.marker(
+                [4.8, 11.15],
+                {}
+            ).addTo(map_41a4cf4ce5df7e653e7bb91daa78eceb);
+        
+    
+            var icon_eeee53a350a3bd2ffd835d6b21a1ac16 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_cac7ee36038293e68d09968da6a2dd4b.setIcon(icon_eeee53a350a3bd2ffd835d6b21a1ac16);
+        
+    
+        var popup_933710ce2f448df4a7e7ef3d20a8ca88 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_824002dade4a475782824b7d7b4bfdf1 = $(`<div id="html_824002dade4a475782824b7d7b4bfdf1" style="width: 100.0%; height: 100.0%;">Tubercule（イモ）<br>Kiboum (vers Diki)</div>`)[0];
+            popup_933710ce2f448df4a7e7ef3d20a8ca88.setContent(html_824002dade4a475782824b7d7b4bfdf1);
+        
+
+        marker_cac7ee36038293e68d09968da6a2dd4b.bindPopup(popup_933710ce2f448df4a7e7ef3d20a8ca88)
+        ;
+
+        
+    
+    
+            var marker_d44deee278fca165c7b7f13ef5a34135 = L.marker(
+                [4.75, 11.217],
+                {}
+            ).addTo(map_41a4cf4ce5df7e653e7bb91daa78eceb);
+        
+    
+            var icon_467aaaaa6f81ede65c677582ce48ba1a = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_d44deee278fca165c7b7f13ef5a34135.setIcon(icon_467aaaaa6f81ede65c677582ce48ba1a);
+        
+    
+        var popup_7cb1348b1fb124b09d3c1868c847402f = L.popup({"maxWidth": "100%"});
+
+        
+            var html_8af45508d8faa49ca80503b1e628dba0 = $(`<div id="html_8af45508d8faa49ca80503b1e628dba0" style="width: 100.0%; height: 100.0%;">Tubercule（イモ）<br>Bafia</div>`)[0];
+            popup_7cb1348b1fb124b09d3c1868c847402f.setContent(html_8af45508d8faa49ca80503b1e628dba0);
+        
+
+        marker_d44deee278fca165c7b7f13ef5a34135.bindPopup(popup_7cb1348b1fb124b09d3c1868c847402f)
+        ;
+
+        
+    
+    
+            var marker_56ddd838e7244856d5e03b68063d8141 = L.marker(
+                [4.816, 11.2],
+                {}
+            ).addTo(map_41a4cf4ce5df7e653e7bb91daa78eceb);
+        
+    
+            var icon_726ff7f653c2209476378522aa717ccf = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_56ddd838e7244856d5e03b68063d8141.setIcon(icon_726ff7f653c2209476378522aa717ccf);
+        
+    
+        var popup_d8ae56ef010a0aa2cdedb04f323fee27 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_7ad8079ec13bda081d55ee98764e4026 = $(`<div id="html_7ad8079ec13bda081d55ee98764e4026" style="width: 100.0%; height: 100.0%;">Water fufu<br>Ndinki</div>`)[0];
+            popup_d8ae56ef010a0aa2cdedb04f323fee27.setContent(html_7ad8079ec13bda081d55ee98764e4026);
+        
+
+        marker_56ddd838e7244856d5e03b68063d8141.bindPopup(popup_d8ae56ef010a0aa2cdedb04f323fee27)
+        ;
+
+        
+    
+    
+            var marker_edb0fd8ac7f3d20973017d812b3849b2 = L.marker(
+                [4.816, 11.2],
+                {}
+            ).addTo(map_41a4cf4ce5df7e653e7bb91daa78eceb);
+        
+    
+            var icon_2f5c678bcb6fd63cd6253f53b8d19e78 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_edb0fd8ac7f3d20973017d812b3849b2.setIcon(icon_2f5c678bcb6fd63cd6253f53b8d19e78);
+        
+    
+        var popup_4067d0730bf1ac0e120dd90c48a70723 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_28e91280e326a84b29641c2d02cf6a41 = $(`<div id="html_28e91280e326a84b29641c2d02cf6a41" style="width: 100.0%; height: 100.0%;">Water fufu<br>Goro</div>`)[0];
+            popup_4067d0730bf1ac0e120dd90c48a70723.setContent(html_28e91280e326a84b29641c2d02cf6a41);
+        
+
+        marker_edb0fd8ac7f3d20973017d812b3849b2.bindPopup(popup_4067d0730bf1ac0e120dd90c48a70723)
+        ;
+
+        
+    
+    
+            var marker_4366b6da5703b36fce04e020512e8f04 = L.marker(
+                [4.95, 11.316],
+                {}
+            ).addTo(map_41a4cf4ce5df7e653e7bb91daa78eceb);
+        
+    
+            var icon_600d81adfbf86f40cb22a1c76f716b2e = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_4366b6da5703b36fce04e020512e8f04.setIcon(icon_600d81adfbf86f40cb22a1c76f716b2e);
+        
+    
+        var popup_155685cbce9ad3e4f64e58f06d52bdff = L.popup({"maxWidth": "100%"});
+
+        
+            var html_1d27b4f66e65fc671b588c494237185f = $(`<div id="html_1d27b4f66e65fc671b588c494237185f" style="width: 100.0%; height: 100.0%;">Water fufu<br>Mbangassina</div>`)[0];
+            popup_155685cbce9ad3e4f64e58f06d52bdff.setContent(html_1d27b4f66e65fc671b588c494237185f);
+        
+
+        marker_4366b6da5703b36fce04e020512e8f04.bindPopup(popup_155685cbce9ad3e4f64e58f06d52bdff)
+        ;
+
+        
+    
+</script>
+</html>
